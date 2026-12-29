@@ -1,0 +1,19 @@
+# 秘密情報
+.env
+.env.*
+!.env.example
+
+# 入れ直せる部品
+node_modules/
+.venv/
+
+# 自動で作られるもの
+__pycache__/
+.pytest_cache/
+dist/
+test-results/
+playwright-report/
+
+# その他
+.vercel/
+.DS_Store
